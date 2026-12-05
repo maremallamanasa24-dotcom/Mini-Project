@@ -1,0 +1,298 @@
+/* ===== RVR NRI University – Utsav 2027 | style.css ===== */
+
+/* ---------- Colours & reset ---------- */
+:root {
+  --primary: #0f172a;
+  --primary-text: #f8fafc;
+  --accent: #f1f5f9;
+  --muted: #f1f5f9;
+  --muted-text: #64748b;
+  --border: #e2e8f0;
+  --card: #ffffff;
+  --error: #e7000b;
+  --gradient-brand: linear-gradient(120deg, #2f2a7d, #a52a91);
+  --gradient-soft: linear-gradient(135deg, #ecdff6, #fbeed6);
+  --gradient-overlay: linear-gradient(180deg, rgba(25, 22, 70, 0.55), rgba(40, 14, 52, 0.75));
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: "Inter", sans-serif;
+  color: var(--primary);
+  background: #ffffff;
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main { flex: 1; }
+h1, h2, h3, .logo { font-family: "Poppins", sans-serif; }
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+img { max-width: 100%; display: block; }
+
+.container { max-width: 1152px; margin: 0 auto; padding: 48px 16px; }
+.container.narrow { max-width: 1024px; }
+
+/* ---------- Navigation bar ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--gradient-brand);
+  color: var(--primary-text);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+.navbar {
+  position: relative;
+  max-width: 1152px;
+  margin: 0 auto;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo { font-size: 1.25rem; font-weight: 700; }
+.logo span { color: var(--accent); }
+
+.menu-toggle { display: none; }
+.menu-btn {
+  display: none;
+  cursor: pointer;
+  border: 1px solid rgba(248, 250, 252, 0.4);
+  border-radius: 6px;
+  padding: 4px 12px;
+}
+
+.nav-links { display: flex; gap: 4px; }
+.nav-links a {
+  display: block;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+.nav-links a:hover { background: rgba(248, 250, 252, 0.15); }
+.nav-links a.active { background: var(--accent); color: var(--primary); }
+
+/* ---------- Page title banner ---------- */
+.page-title {
+  background: var(--gradient-soft);
+  padding: 48px 16px;
+  text-align: center;
+}
+.page-title h1 { font-size: 2.25rem; color: var(--primary); }
+.page-title p { margin-top: 8px; color: var(--muted-text); }
+
+/* ---------- Home: promotional banner ---------- */
+.hero {
+  position: relative;
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 16px;
+  background: var(--gradient-overlay), url("images/banner.jpg") center / cover no-repeat;
+}
+.hero-content { max-width: 768px; color: var(--primary-text); }
+.hero-tag { font-weight: 600; text-transform: uppercase; letter-spacing: 0.2em; color: var(--accent); }
+.hero h1 { margin-top: 12px; font-size: 3rem; line-height: 1.1; }
+.hero-text { margin-top: 16px; font-size: 1.125rem; }
+.hero-buttons { margin-top: 32px; display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; }
+
+.btn {
+  padding: 12px 24px;
+  border-radius: 999px;
+  font-weight: 600;
+  transition: transform 0.2s, background 0.2s, color 0.2s;
+}
+.btn-primary { background: var(--accent); color: var(--primary); box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25); }
+.btn-primary:hover { transform: scale(1.05); }
+.btn-outline { border: 2px solid var(--primary-text); }
+.btn-outline:hover { background: var(--primary-text); color: var(--primary); }
+
+.welcome { max-width: 1024px; margin: 0 auto; padding: 64px 16px; text-align: center; }
+.welcome h2 { font-size: 1.875rem; color: var(--primary); }
+.welcome > p { max-width: 672px; margin: 16px auto 0; color: var(--muted-text); }
+
+.feature-grid { margin-top: 40px; display: grid; grid-template-columns: 1fr; gap: 24px; }
+.feature-card {
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+.feature-card .icon { font-size: 2.25rem; }
+.feature-card h3 { margin-top: 12px; font-size: 1.25rem; }
+.feature-card p { margin-top: 8px; font-size: 0.875rem; color: var(--muted-text); }
+
+/* ---------- Events page ---------- */
+.event-section { margin-bottom: 48px; }
+.section-heading {
+  margin-bottom: 24px;
+  padding-left: 12px;
+  border-left: 4px solid #a52a91;
+  font-size: 1.5rem;
+  color: var(--primary);
+}
+.event-grid { display: grid; grid-template-columns: 1fr; gap: 24px; }
+.event-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.event-card:hover { transform: translateY(-4px); box-shadow: 0 14px 28px rgba(0, 0, 0, 0.15); }
+.badge {
+  align-self: flex-start;
+  background: var(--muted);
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+.event-card h3 { margin-top: 12px; font-size: 1.25rem; }
+.event-card ul { margin-top: 12px; font-size: 0.875rem; }
+.event-card ul li { margin-bottom: 4px; }
+.event-card p { margin-top: 12px; font-size: 0.875rem; color: var(--muted-text); }
+
+/* ---------- Schedule table ---------- */
+.table-wrap {
+  overflow-x: auto;
+  border: 2px solid var(--border);
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+.schedule-table { width: 100%; min-width: 640px; border-collapse: collapse; text-align: left; font-size: 0.875rem; }
+.schedule-table thead { background: var(--gradient-brand); color: var(--primary-text); }
+.schedule-table th, .schedule-table td { padding: 12px 16px; }
+.schedule-table tbody tr { border-top: 1px solid var(--border); }
+.schedule-table tbody tr:nth-child(odd) { background: var(--card); }
+.schedule-table tbody tr:nth-child(even) { background: var(--muted); }
+.schedule-table .strong { font-weight: 500; }
+.schedule-table .bold { font-weight: 600; }
+
+/* ---------- Registration form ---------- */
+.form-container { max-width: 576px; }
+.reg-form {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+}
+.form-group { margin-bottom: 20px; }
+.form-group label { display: block; margin-bottom: 4px; font-weight: 600; }
+.form-group input, .form-group select {
+  width: 100%;
+  padding: 8px 12px;
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  font: inherit;
+  background: #ffffff;
+}
+.form-group input:focus, .form-group select:focus { outline: none; border-color: var(--primary); }
+
+/* Error message appears only when a filled-in field is invalid (pure CSS) */
+.hint { display: none; margin-top: 4px; font-size: 0.875rem; color: var(--error); }
+.form-group input:not(:placeholder-shown):invalid { border-color: var(--error); }
+.form-group input:not(:placeholder-shown):invalid + .hint { display: block; }
+
+.btn-submit {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 999px;
+  background: var(--gradient-brand);
+  color: var(--primary-text);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  transition: opacity 0.2s;
+}
+.btn-submit:hover { opacity: 0.9; }
+
+/* Thank-you message shows after submitting (page opens at #thanks) */
+.thanks {
+  display: none;
+  margin-bottom: 24px;
+  padding: 16px;
+  border: 2px solid #a52a91;
+  border-radius: 12px;
+  background: var(--muted);
+}
+.thanks:target { display: block; }
+
+/* ---------- Gallery ---------- */
+.gallery-grid { display: grid; grid-template-columns: 1fr; gap: 24px; }
+.gallery-item {
+  overflow: hidden;
+  background: var(--card);
+  border: 4px solid var(--card);
+  border-radius: 16px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+}
+.gallery-item img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; transition: transform 0.5s; }
+.gallery-item:hover img { transform: scale(1.1); }
+.gallery-item figcaption { padding: 12px; text-align: center; font-weight: 600; }
+
+/* ---------- Footer ---------- */
+.site-footer { background: var(--primary); color: var(--primary-text); }
+.footer-grid { max-width: 1152px; margin: 0 auto; padding: 40px 16px; display: grid; grid-template-columns: 1fr; gap: 24px; }
+.footer-grid h3 { font-size: 1.125rem; }
+.footer-grid p, .footer-links { margin-top: 8px; font-size: 0.875rem; opacity: 0.8; }
+.footer-links { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; }
+.footer-links a:hover { text-decoration: underline; }
+.copyright {
+  border-top: 1px solid rgba(248, 250, 252, 0.2);
+  padding: 16px;
+  text-align: center;
+  font-size: 0.75rem;
+  opacity: 0.7;
+}
+
+/* ---------- Responsive: tablet ---------- */
+@media (min-width: 640px) {
+  .feature-grid { grid-template-columns: repeat(3, 1fr); }
+  .event-grid, .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ---------- Responsive: desktop ---------- */
+@media (min-width: 768px) {
+  .page-title h1 { font-size: 3rem; }
+  .hero h1 { font-size: 4.5rem; }
+  .hero-text { font-size: 1.25rem; }
+  .reg-form { padding: 32px; }
+  .footer-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (min-width: 1024px) {
+  .event-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* ---------- Responsive: mobile menu ---------- */
+@media (max-width: 767px) {
+  .menu-btn { display: block; }
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    flex-direction: column;
+    padding: 16px;
+    background: var(--primary);
+  }
+  .menu-toggle:checked ~ .nav-links { display: flex; }
+}

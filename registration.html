@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register – RVR NRI University Utsav 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="index.html" class="logo">RVR NRI <span>Fest</span></a>
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="menu-btn" aria-label="Toggle menu">&#9776;</label>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="schedule.html">Schedule</a></li>
+        <li><a href="registration.html" class="active">Registration</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-title">
+      <h1>Event Registration</h1>
+      <p>Fill in your details to secure your spot</p>
+    </section>
+    <div class="container form-container">
+      <div id="thanks" class="thanks">
+        🎉 Thank you! Your registration has been submitted. A confirmation will be sent to your email.
+      </div>
+      <form class="reg-form" action="registration.html#thanks" method="get">
+        <div class="form-group">
+          <label for="name">Student Name</label>
+          <input type="text" id="name" name="name" placeholder="e.g. Ravi Kumar" minlength="2" maxlength="100" required>
+          <small class="hint">Please enter your full name</small>
+        </div>
+        <div class="form-group">
+          <label for="roll">Roll Number</label>
+          <input type="text" id="roll" name="roll" placeholder="e.g. 22CS101" pattern="[A-Za-z0-9]{4,15}" title="Roll number should be 4–15 letters/digits" required>
+          <small class="hint">Roll number should be 4&ndash;15 letters/digits</small>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" maxlength="255" required>
+          <small class="hint">Please enter a valid email</small>
+        </div>
+        <div class="form-group">
+          <label for="event">Select Event</label>
+          <select id="event" name="event" required>
+            <option value="">-- Choose an event --</option>
+              <optgroup label="Technical">
+                <option value="Code Sprint Hackathon">Code Sprint Hackathon</option>
+                <option value="Robo Wars">Robo Wars</option>
+                <option value="Paper Presentation">Paper Presentation</option>
+              </optgroup>
+              <optgroup label="Cultural">
+                <option value="Classical Dance">Classical Dance</option>
+                <option value="Battle of Bands">Battle of Bands</option>
+                <option value="Fashion Walk">Fashion Walk</option>
+              </optgroup>
+              <optgroup label="Sports">
+                <option value="Cricket Tournament">Cricket Tournament</option>
+                <option value="Volleyball Match">Volleyball Match</option>
+                <option value="100m Sprint">100m Sprint</option>
+              </optgroup>
+          </select>
+          <small class="hint">Please select an event</small>
+        </div>
+        <button type="submit" class="btn-submit">Submit Registration</button>
+      </form>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <h3>RVR NRI University</h3>
+        <p>Empowering students through knowledge, innovation and culture.</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>Chowdavaram, Guntur, Andhra Pradesh<br>events@rvrnri.edu.in &middot; +91 98765 43210</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="schedule.html">Schedule</a></li>
+          <li><a href="registration.html">Registration</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2027 RVR NRI University. All rights reserved.</p>
+  </footer>
+</body>
+</html>
